@@ -26,7 +26,7 @@ export default function App() {
 
   let eventLabel = 'Our Wedding Celebration';
 
-  const weddingDate = new Date('2026-11-13T09:30:00');
+  const weddingDate = new Date('2027-08-25T09:30:00');
 
   useEffect(() => {
 

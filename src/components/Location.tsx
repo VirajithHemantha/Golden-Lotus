@@ -10,11 +10,11 @@ export const Location: React.FC<LocationProps> = ({ event = 'both' }) => {
   const venues = [
     {
       id: 'ceremony',
-      name: "Peradeniya Rest House",
-      city: "Kings Hall",
+      name: "Blue Lotus Hotel",
+      city: "Lotus Ballroom",
       quote: `"අපගේ ජීවිතයේ සුන්දරම දිනය සමරන ස්ථානය"`,
       liveLocationUrl: "https://maps.app.goo.gl/Z31XBmu5mY93Kkff6",
-      imageUrl: "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWlx9xl9zAhl0ZFBotFx8iieGU0CogiRruE7TukgVjV1uUB5vOQFj1bMjNfQHrlA0xX9zawrZWsm_LcPV2psqTvai9v3Rs83jL6zADNGi8MjTlSNpKfBi7BZ2-B2QnaLrlb2L4U4=w408-h306-k-no",
+      imageUrl: "/hotel.png",
       label: "උත්සව භූමිය"
     }
   ];

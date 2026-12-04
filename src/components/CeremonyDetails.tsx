@@ -48,7 +48,7 @@ export const CeremonyDetails: React.FC<CeremonyDetailsProps> = ({ event = 'both'
                 </div>
                 <div>
                   <h4 className="font-sinhala text-2xl sm:text-3xl text-stone-800 group-hover:text-brand-plum transition-colors duration-500">
-                    දිනය: 2026 නොවැම්බර් 13
+                    දිනය: 2027 අගෝස්තු 25
                   </h4>
                 </div>
               </div>
@@ -60,7 +60,7 @@ export const CeremonyDetails: React.FC<CeremonyDetailsProps> = ({ event = 'both'
                 </div>
                 <div>
                   <h4 className="font-sinhala text-2xl sm:text-3xl text-stone-800 leading-relaxed group-hover:text-brand-plum transition-colors duration-500">
-                    <span className="font-semibold text-stone-700">ස්ථානය:</span> පේරාදේණිය රෙස්ට් හවුස්, <br className="hidden sm:block" /> කිංග්ස් හෝල්
+                    <span className="font-semibold text-stone-700">ස්ථානය:</span> බ්ලූ ලෝටස් හෝටලය, <br className="hidden sm:block" /> ලෝටස් බෝල්රූම්
                   </h4>
                 </div>
               </div>

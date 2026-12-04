@@ -140,10 +140,10 @@ export function InvitationContent({
         <footer className="py-8 bg-white border-t border-brand-lavender/20 text-center relative overflow-hidden mt-10">
           <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-brand-lavender/10 blur-[80px] rounded-full pointer-events-none" />
           <Heart className="w-6 h-6 mx-auto mb-6 text-brand-plum fill-brand-lavender/20" />
-          <p className="font-names text-4xl sm:text-5xl text-stone-800 mb-1">අසේල සහ සෙව්මිණි</p>
+          <p className="font-names text-4xl sm:text-5xl text-stone-800 mb-1">තරුෂි සහ දෙනුවන්</p>
 
           <span className="text-sm sm:text-base uppercase tracking-[0.4em] font-sans text-stone-400 font-semibold block mb-8">
-            November 13, 2026
+            August 25, 2027
           </span>
           <p className="text-stone-400 text-base mt-4 font-sans tracking-wider">
             ඔබටත් මෙවැනි අලංකාර මංගල වෙබ් අඩවියක් අවශ්‍යද? සාදාගන්න <a target="_blank" rel="noreferrer" className="text-brand-plum font-bold hover:text-brand-rose transition-colors underline decoration-brand-plum/30 hover:decoration-brand-rose" href="https://wa.me/94707819074">invitemint</a>
